@@ -1,0 +1,17 @@
+.btn {
+  color: var(--neutral-text);
+  background: transparent;
+  border: 1px solid var(--neutral-text);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 24px;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 120%;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}

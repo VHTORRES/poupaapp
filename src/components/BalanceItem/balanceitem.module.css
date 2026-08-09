@@ -1,0 +1,29 @@
+.account {
+  display: flex;
+  justify-content: space-between;
+  color: var(--neutral-text);
+}
+
+.bank {
+  font-size: 15px;
+  display: flex;
+  font-weight: 600;
+}
+
+.over {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100px;
+}
+
+.over p {
+  margin: 0%;
+  line-height: 120%;
+  font-size: 15px;
+}
+
+.over p:first-child {
+  font-weight: 600;
+}
